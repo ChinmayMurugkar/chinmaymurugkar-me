@@ -1,0 +1,139 @@
+/* Hot Path additions on top of the Load Bearing stylesheet (copied verbatim as load-bearing.css).
+   Everything here reuses the Load Bearing tokens; nothing redefines a Load Bearing class. */
+
+/* Theme button and icon swaps that React did by re-rendering */
+[data-theme-toggle] .icon:last-child { display: none; }
+:root[data-theme='dark'] [data-theme-toggle] .icon:first-child { display: none; }
+:root[data-theme='dark'] [data-theme-toggle] .icon:last-child { display: block; }
+[data-expand] .icon:last-child { display: none; }
+.fig--expanded [data-expand] .icon:first-child { display: none; }
+.fig--expanded [data-expand] .icon:last-child { display: block; }
+[data-play] .icon:last-child { display: none; }
+[data-play].is-playing .icon:first-child { display: none; }
+[data-play].is-playing .icon:last-child { display: block; }
+.side-lesson__mark:empty { color: transparent; }
+.side-scrim { display: none; }
+@media (max-width: 860px) { .side-scrim { display: block; } }
+.rail__link { text-decoration: none; }
+.side-section:not(.is-open) .side-section__lessons { display: none; }
+
+/* Probe as a native details element */
+details.probe > summary { list-style: none; cursor: pointer; }
+details.probe > summary::-webkit-details-marker { display: none; }
+details.probe .probe__q .icon:last-of-type { display: none; }
+details.probe[open] .probe__q .icon:first-of-type { display: none; }
+details.probe[open] .probe__q .icon:last-of-type { display: block; }
+
+/* A term defined on first use */
+.callout--term { background: color-mix(in srgb, var(--cat-data) 9%, var(--surface)); border-left: 3px solid var(--cat-data); }
+.callout--term .callout__tag { color: var(--cat-data); }
+
+/* Numbers to know: the Load Bearing numbers grid with a heading and source links */
+.ntk { margin: 28px 0; }
+.ntk > .eyebrow { margin-bottom: 8px; }
+.ntk .numbers { margin: 0; }
+.ntk .numbers__item small a { color: var(--accent-ink); }
+
+/* Trade-offs table: the matrix layout with prose cells */
+.matrix--text td { font-size: 13.5px; color: var(--ink-2); min-width: 150px; }
+.matrix--text thead th { white-space: normal; }
+
+/* Check yourself */
+.quiz { margin-top: 40px; padding: 20px 24px 10px; border: 1.5px solid var(--line-2); border-radius: 14px; }
+.quiz > .eyebrow { margin-bottom: 10px; }
+.quiz ol { margin: 0; padding-left: 20px; }
+.quiz li { margin-bottom: 16px; }
+.quiz__q { margin: 0 0 6px; font-weight: 500; font-size: 15.5px; line-height: 1.5; }
+.quiz__a summary { cursor: pointer; font: 500 12.5px var(--mono); color: var(--accent-ink); width: max-content; }
+.quiz__a > div { margin-top: 6px; padding: 10px 14px; border-radius: 10px; background: var(--surface-2); font-size: 15px; line-height: 1.6; }
+
+/* Unverified figures are visible on the page, never hidden */
+.todo-verify { display: inline-block; margin: 0 2px; padding: 0 6px; border-radius: 5px; font: 600 10.5px/1.7 var(--mono); letter-spacing: .03em; color: var(--danger); background: var(--danger-soft); vertical-align: 1px; }
+
+/* Overview cards for lessons not yet written, and the planned next lesson */
+.ov-card.is-unwritten { border-style: dashed; background: transparent; }
+.ov-card.is-unwritten h3, .ov-card.is-unwritten p { color: var(--ink-3); }
+.ov-card.is-unwritten:hover { transform: none; border-color: var(--line); }
+.ov-card__done { display: inline-flex; width: 14px; height: 14px; border-radius: 50%; border: 1.3px solid var(--line-2); align-items: center; justify-content: center; }
+.ov-card__done.is-done { border-color: var(--ok); background: var(--ok); color: var(--surface); }
+.ov-card__done .icon { width: 10px; height: 10px; stroke-width: 3; }
+.next-card--planned { border-style: dashed; }
+.next-card--planned b { color: var(--ink-2); }
+
+/* Hand-drawn figures: same tokens and categories as the diagram kit */
+.hp { display: block; width: 100%; height: auto; font-family: var(--sans); }
+.hp-box { fill: var(--surface); stroke: color-mix(in srgb, var(--c, var(--ink-3)) 45%, var(--line-2)); stroke-width: 1.25; }
+.hp-fill { fill: color-mix(in srgb, var(--c, var(--ink-3)) 14%, var(--surface)); stroke: color-mix(in srgb, var(--c, var(--ink-3)) 55%, var(--line-2)); stroke-width: 1.25; }
+.hp-solid { fill: var(--c, var(--ink-3)); }
+.hp-soft { fill: color-mix(in srgb, var(--c, var(--ink-3)) 22%, transparent); }
+.hp-line { fill: none; stroke: var(--ink-3); stroke-width: 1.5; }
+.hp-line--c { stroke: var(--c); }
+.hp-dash { stroke-dasharray: 5 4; }
+.hp-t { font-size: 13px; font-weight: 600; fill: var(--ink); }
+.hp-s { font: 400 11px var(--mono); fill: var(--ink-3); }
+.hp-m { font: 500 11.5px var(--mono); fill: var(--ink-2); }
+.hp-c { fill: var(--c); }
+.hp-head { fill: var(--ink-3); }
+.hp-grid { stroke: var(--line); stroke-width: 1; }
+.hp-zone { fill: color-mix(in srgb, var(--surface-2) 45%, transparent); stroke: var(--line-2); stroke-dasharray: 5 5; }
+.hp-zone-t { font: 500 10.5px var(--mono); letter-spacing: .08em; fill: var(--ink-3); }
+.hp-hot { fill: var(--danger-soft); stroke: color-mix(in srgb, var(--danger) 50%, transparent); }
+.hp-danger { fill: var(--danger); }
+
+/* Book introduction on the overview page */
+.ov-card.is-static:hover { transform: none; border-color: var(--line); }
+.book-intro .ov-card { cursor: default; }
+.book-intro__cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; margin-top: 20px; align-items: start; }
+.book-intro__cols .takeaways { margin-top: 0; }
+.book-intro__side { padding: 18px 22px; border: 1.5px solid var(--line-2); border-radius: 14px; }
+.book-intro__side ul { margin: 6px 0 16px; padding-left: 18px; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+.book-intro__side p { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+@media (max-width: 860px) { .book-intro__cols { grid-template-columns: 1fr; } }
+
+/* Book subtitle under the hero title */
+.hero .hero__text .hero__subtitle { margin: 6px 0 10px; font: italic 400 27px/1.3 var(--serif); color: var(--ink); max-width: none; }
+
+/* Code listings and framework notes */
+.code { margin: 0; padding: 14px 16px; overflow-x: auto; font: 500 12.8px/1.6 var(--mono); background: var(--surface-2); border-radius: 10px; color: var(--ink); tab-size: 4; }
+.lesson .code code { background: none; padding: 0; font: inherit; }
+.code__c { color: var(--ink-3); font-style: italic; }
+.fw { margin: 0; padding: 14px 16px 6px; display: grid; gap: 8px; }
+.fw > div { display: grid; grid-template-columns: 150px 1fr; gap: 12px; font-size: 14px; line-height: 1.55; }
+.fw dt { font: 600 12px/1.9 var(--mono); color: var(--accent-ink); }
+.fw dd { margin: 0; color: var(--ink-2); }
+@media (max-width: 640px) { .fw > div { grid-template-columns: 1fr; gap: 2px; } }
+
+/* Front matter blocks on a book index */
+.front-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; align-items: start; }
+.front-cols .takeaways { margin-top: 0; }
+.front-about { margin-top: 20px; }
+.front-about p { margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink-2); }
+.hero .hero__text blockquote.hero__tagline { margin: 4px 0 14px; padding-left: 14px; border-left: 3px solid var(--accent); font: 500 18px/1.45 var(--sans); color: var(--ink); }
+@media (max-width: 860px) { .front-cols { grid-template-columns: 1fr; } }
+
+/* Lesson overview video at the top of a lesson */
+.lesson-video { margin: 0 0 32px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #0b0d12; }
+.lesson-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0b0d12; }
+.lesson-video figcaption { padding: 10px 16px; font-size: 13px; color: var(--ink-3, #6b7280); background: var(--surface); border-top: 1px solid var(--line); }
+
+/* Design problems: new-in-this-step highlight, tiles, severity table, say callout */
+.sd-node--new .sd-node__box { stroke-width: 2.6; stroke-dasharray: none; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--accent) 45%, transparent)); }
+.sd-node--new .sd-node__label { font-weight: 700; }
+.sd-edge--new .sd-edge__line { stroke-width: 2.4; }
+.tiles { display: grid; grid-template-columns: repeat(var(--tile-cols, 3), minmax(0, 1fr)); gap: 10px; padding: 14px; }
+@media (max-width: 640px) { .tiles { grid-template-columns: 1fr; } }
+.tile { border: 1px solid var(--line); border-left: 4px solid var(--tile-c, var(--ink-3)); border-radius: 10px; padding: 10px 12px; background: color-mix(in srgb, var(--tile-c, var(--ink-3)) 6%, var(--surface)); display: flex; flex-direction: column; gap: 4px; }
+.tile[data-cat="compute"] { --tile-c: var(--cat-compute); } .tile[data-cat="data"] { --tile-c: var(--cat-data); }
+.tile[data-cat="stream"] { --tile-c: var(--cat-stream); } .tile[data-cat="control"] { --tile-c: var(--cat-control); }
+.tile[data-cat="fast"] { --tile-c: var(--cat-fast); } .tile[data-cat="edge"] { --tile-c: var(--cat-edge); }
+.tile[data-cat="ok"] { --tile-c: var(--ok); } .tile[data-cat="bad"] { --tile-c: var(--danger); }
+.tile__label { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); }
+.tile__value { font-family: var(--mono, ui-monospace, monospace); font-size: 1.05rem; line-height: 1.3; }
+.tile__note { font-size: .85rem; color: var(--ink-3); }
+.sev tr.sev--red th, .sev tr.sev--red td { background: color-mix(in srgb, var(--danger) 9%, var(--surface)); }
+.sev tr.sev--yellow th, .sev tr.sev--yellow td { background: color-mix(in srgb, #d9a400 10%, var(--surface)); }
+.sev tr.sev--green th, .sev tr.sev--green td { background: color-mix(in srgb, var(--ok) 9%, var(--surface)); }
+.sev__dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; vertical-align: 1px; }
+.sev--red .sev__dot { background: var(--danger); } .sev--yellow .sev__dot { background: #d9a400; } .sev--green .sev__dot { background: var(--ok); }
+.callout--say { border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.callout--say p { font-style: italic; margin: 0; }
