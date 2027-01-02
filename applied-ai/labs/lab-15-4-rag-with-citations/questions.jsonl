@@ -1,0 +1,16 @@
+{"q": "How long do I have to return something for a refund?", "relevant": ["refunds#refund-window"]}
+{"q": "My lamp arrived smashed, can I still get my money back after 6 weeks?", "relevant": ["refunds#damaged-items"]}
+{"q": "When will the refund show up on my card?", "relevant": ["refunds#refund-method"]}
+{"q": "I paid with a gift card, how will I be refunded?", "relevant": ["refunds#refund-method"]}
+{"q": "How much is express shipping?", "relevant": ["shipping#delivery-times"]}
+{"q": "Do you deliver to Reykjavik?", "relevant": ["shipping#international-shipping"]}
+{"q": "Tracking says delivered but nothing arrived", "relevant": ["shipping#lost-parcels"]}
+{"q": "Who pays import taxes for orders to Norway?", "relevant": ["shipping#international-shipping"]}
+{"q": "How do I update the email on my account?", "relevant": ["accounts#changing-your-email"]}
+{"q": "Please remove my account entirely", "relevant": ["accounts#deleting-your-account"]}
+{"q": "Can I get 2FA codes by text message?", "relevant": ["accounts#two-factor-authentication"]}
+{"q": "I see two charges for one order", "relevant": ["billing#duplicate-charges"]}
+{"q": "I need an invoice showing my company's VAT number", "relevant": ["billing#invoices-and-vat"]}
+{"q": "Checkout fails with E-4417", "relevant": ["billing#error-e-4417"]}
+{"q": "I forgot to enter my discount code, can you apply it now?", "relevant": ["promotions#promo-codes"]}
+{"q": "Do gift cards expire?", "relevant": ["promotions#gift-cards"]}
