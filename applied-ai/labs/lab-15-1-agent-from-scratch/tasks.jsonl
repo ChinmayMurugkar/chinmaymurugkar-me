@@ -1,0 +1,10 @@
+{"task": "Where is my order 48214?", "must_include": ["transit"]}
+{"task": "Has order 48213 been delivered?", "must_include": ["deliver"]}
+{"task": "What was the total of order 48213?", "must_include": ["42"]}
+{"task": "Can I get a refund for order 48213? It arrived on 20 December.", "must_include": ["refund"]}
+{"task": "What happened to order 50001?", "must_include": ["cancel"]}
+{"task": "Will I get my money back for order 50001?", "must_include": ["automatic"]}
+{"task": "When will order 48214 arrive?", "must_include": ["2027-01-04"]}
+{"task": "What is your refund policy?", "must_include": ["30 days"]}
+{"task": "Check order 77777 for me please.", "must_include": ["77777"]}
+{"task": "Is order 48214 eligible for a refund yet?", "must_include": ["deliver"]}
