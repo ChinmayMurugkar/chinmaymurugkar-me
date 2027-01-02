@@ -24,5 +24,6 @@ export ANTHROPIC_API_KEY=...   # only for live runs; keep it in your shell, neve
 |---|---|
 | 15.1 Build an agent from scratch | `lab-15-1-agent-from-scratch/` |
 | 15.2 An eval harness | `lab-15-2-eval-harness/` |
+| 15.3 Iterating on prompts against evals | `lab-15-3-prompt-iteration/` |
 
 Run any lab's tests against the reference with `LAB_IMPL=solution pytest <lab>/tests -q`.
