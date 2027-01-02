@@ -26,5 +26,6 @@ export ANTHROPIC_API_KEY=...   # only for live runs; keep it in your shell, neve
 | 15.2 An eval harness | `lab-15-2-eval-harness/` |
 | 15.3 Iterating on prompts against evals | `lab-15-3-prompt-iteration/` |
 | 15.4 RAG end to end with verified citations | `lab-15-4-rag-with-citations/` |
+| 15.5 Reliable structured outputs and idempotent tools | `lab-15-5-structured-outputs/` |
 
 Run any lab's tests against the reference with `LAB_IMPL=solution pytest <lab>/tests -q`.
