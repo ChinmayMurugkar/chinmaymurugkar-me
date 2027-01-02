@@ -1,2 +1,5 @@
 anthropic>=0.40
 pytest>=8
+pydantic>=2
+openai>=1.40   # only for lab 15.7 evaluate.py (talks to vLLM)
+voyageai      # optional, lab 15.4 EMBED=voyage

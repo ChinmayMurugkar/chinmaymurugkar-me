@@ -28,5 +28,6 @@ export ANTHROPIC_API_KEY=...   # only for live runs; keep it in your shell, neve
 | 15.4 RAG end to end with verified citations | `lab-15-4-rag-with-citations/` |
 | 15.5 Reliable structured outputs and idempotent tools | `lab-15-5-structured-outputs/` |
 | 15.6 Cutting cost and latency | `lab-15-6-cost-and-latency/` |
+| 15.7 Fine-tune a small model vs prompting | `lab-15-7-fine-tuning/` |
 
 Run any lab's tests against the reference with `LAB_IMPL=solution pytest <lab>/tests -q`.

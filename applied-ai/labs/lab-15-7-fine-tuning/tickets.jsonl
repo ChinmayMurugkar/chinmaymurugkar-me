@@ -1,0 +1,443 @@
+{"input": "order 52737 arrived damaged, the box was crushed", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "can I get an invoice for order 50856 with my VAT number asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, hello asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: refund for order 48665 please, it arrived broken asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "I was charged twice for order 58334 please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: do you ship to Brazil!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "what payment methods do you accept!!", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, delete my account and all my data", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: someone is using my card on your site, 3 orders I didn't make please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, my account was hacked, there are orders I didn't place asap", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "URGENT: change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, what payment methods do you accept", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, how much is express shipping asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "quick question: your website is slow today please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "how do I turn on two-factor authentication please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: can I get an invoice for order 41604 with my VAT number!!", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, my account was hacked, there are orders I didn't place asap", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hi, your website is slow today asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, can I get an invoice for order 46414 with my VAT number", "expected": {"category": "billing", "priority": "low"}}
+{"input": "do you ship to Iceland", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: do you ship to Iceland", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: order 41397 arrived damaged, the box was crushed!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: my account was hacked, there are orders I didn't place!!", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "quick question: someone is using my card on your site, 6 orders I didn't make!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "URGENT: do you charge tax on international orders", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: order 46657 arrived damaged, the box was crushed!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: can I get an invoice for order 45297 with my VAT number please help", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, is the oak desk back in stock", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, how much is express shipping", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "where is order 42666, it's 5 days late thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: can I change the address for order 41912", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: your site charged me in the wrong currency and support ignored me asap", "expected": {"category": "other", "priority": "normal"}}
+{"input": "your website is slow today asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: can I change the address for order 50137!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: refund for order 40551 please, it arrived broken please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "delete my account and all my data asap", "expected": {"category": "account", "priority": "normal"}}
+{"input": "my discount code didn't apply to order 47051", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: the total on order 47133 is wrong asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "where is order 52089, it's 6 days late", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: the password reset email never arrives thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "quick question: someone changed my password and email, I'm locked out!!", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "what payment methods do you accept thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: thanks! asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: how do I turn on two-factor authentication thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "someone changed my password and email, I'm locked out", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hello team, the password reset email never arrives!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "refund for order 51999 please, it arrived broken!!", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: hello", "expected": {"category": "other", "priority": "low"}}
+{"input": "can I get an invoice for order 52068 with my VAT number thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, can I change the address for order 40376 asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hello team, how do I turn on two-factor authentication thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, fraud alert: charges from you I never authorised, order 59304 please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "is the blue kettle back in stock asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: my discount code didn't apply to order 56539 asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "how do I turn on two-factor authentication", "expected": {"category": "account", "priority": "low"}}
+{"input": "my card was charged 5 times in an hour, I didn't buy anything", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "how long does standard delivery take!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "how do I change my email address!!", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, how do I change my email address asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, the total on order 55527 is wrong!!", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: how long does standard delivery take asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hello team, I was charged twice for order 58359 asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: what payment methods do you accept!!", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: is the blue kettle back in stock please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, thanks! asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: where do I see my order history please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "someone is using my card on your site, 2 orders I didn't make thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "fraud alert: charges from you I never authorised, order 53608", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, how much is express shipping asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: what payment methods do you accept", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: where is order 49115, it's 4 days late!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: tracking says order 47573 was delivered but it never arrived please help", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "URGENT: thanks!", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: parcel 40486 marked delivered, nothing here, it was a gift", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, refund for order 47489 please, it arrived broken!!", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hi, someone is using my card on your site, 4 orders I didn't make!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "tracking says order 40207 was delivered but it never arrived!!", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hi, do you ship to Brazil", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hello team, where is order 56512, it's 5 days late", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "URGENT: your site charged me in the wrong currency and support ignored me asap", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hello team, can I get an invoice for order 44879 with my VAT number", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, refund for order 45949 please, it arrived broken asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: my discount code didn't apply to order 59228", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "my discount code didn't apply to order 56193", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "order 46717 arrived damaged, the box was crushed please help", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: someone changed my password and email, I'm locked out asap", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "I want to complain about a rude delivery driver", "expected": {"category": "other", "priority": "normal"}}
+{"input": "tracking says order 52081 was delivered but it never arrived asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "someone is using my card on your site, 5 orders I didn't make", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "my card was charged 3 times in an hour, I didn't buy anything!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "quick question: do you sell gift cards", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: order 44647 arrived damaged, the box was crushed please help", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: my account was hacked, there are orders I didn't place", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hello team, I want to complain about a rude delivery driver", "expected": {"category": "other", "priority": "normal"}}
+{"input": "can I change the address for order 56003 asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: refund for order 58122 please, it arrived broken", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hi, fraud alert: charges from you I never authorised, order 45774 thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, how do I change my email address please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: do you charge tax on international orders", "expected": {"category": "billing", "priority": "low"}}
+{"input": "refund for order 46611 please, it arrived broken thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: tracking says order 43294 was delivered but it never arrived thanks", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, my card was charged 5 times in an hour, I didn't buy anything asap", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, your site charged me in the wrong currency and support ignored me please help", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hello team, tracking says order 49631 was delivered but it never arrived", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "change my account email to new@example.com thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: tracking says order 48107 was delivered but it never arrived please help", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: fraud alert: charges from you I never authorised, order 46814", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "thanks! thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, how long does standard delivery take!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "how do I turn on two-factor authentication!!", "expected": {"category": "account", "priority": "low"}}
+{"input": "hello team, refund for order 50862 please, it arrived broken thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "the total on order 42959 is wrong please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "do you sell gift cards!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "how do I change my email address", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, your site charged me in the wrong currency and support ignored me", "expected": {"category": "other", "priority": "normal"}}
+{"input": "I want to complain about a rude delivery driver asap", "expected": {"category": "other", "priority": "normal"}}
+{"input": "fraud alert: charges from you I never authorised, order 44722", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "quick question: is the blue kettle back in stock", "expected": {"category": "other", "priority": "low"}}
+{"input": "someone changed my password and email, I'm locked out", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hi, can I change the address for order 55561!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "how much is express shipping", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "do you charge tax on international orders thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "where do I see my order history", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: is the blue kettle back in stock thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, your website is slow today", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: how do I change my email address please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: I want to complain about a rude delivery driver please help", "expected": {"category": "other", "priority": "normal"}}
+{"input": "URGENT: how long does standard delivery take please help", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "how do I change my email address asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: parcel 52151 marked delivered, nothing here, it was a gift!!", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, hello thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "thanks! thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: fraud alert: charges from you I never authorised, order 55993", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "quick question: do you ship to Iceland asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hi, the total on order 42297 is wrong thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hi, why is my account suspended!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, your website is slow today please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, can I get an invoice for order 52233 with my VAT number please help", "expected": {"category": "billing", "priority": "low"}}
+{"input": "how do I turn on two-factor authentication thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, refund for order 51991 please, it arrived broken", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "your site charged me in the wrong currency and support ignored me", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hello team, what payment methods do you accept", "expected": {"category": "billing", "priority": "low"}}
+{"input": "refund for order 47813 please, it arrived broken", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: the password reset email never arrives please help", "expected": {"category": "account", "priority": "normal"}}
+{"input": "quick question: my account was hacked, there are orders I didn't place", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hello thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: my card was charged 2 times in an hour, I didn't buy anything", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, I was charged twice for order 44638", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "do you ship to Brazil", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hello!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "someone changed my password and email, I'm locked out asap", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hello team, I was charged twice for order 56985 please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "do you sell gift cards please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "refund for order 43084 please, it arrived broken", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: thanks! asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, your site charged me in the wrong currency and support ignored me!!", "expected": {"category": "other", "priority": "normal"}}
+{"input": "quick question: someone is using my card on your site, 6 orders I didn't make", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "my card was charged 6 times in an hour, I didn't buy anything asap", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, change my account email to new@example.com!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "quick question: is the blue kettle back in stock asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, how do I change my email address", "expected": {"category": "account", "priority": "low"}}
+{"input": "hello team, order 40868 arrived damaged, the box was crushed please help", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "how long does standard delivery take please help", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hi, can I change the address for order 51703", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "URGENT: how long does standard delivery take", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "your website is slow today please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, where is order 42175, it's 6 days late thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "your website is slow today asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: fraud alert: charges from you I never authorised, order 41722 please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, change my account email to new@example.com thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, how long does standard delivery take", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "someone changed my password and email, I'm locked out", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "refund for order 54604 please, it arrived broken!!", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: your site charged me in the wrong currency and support ignored me!!", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hello team, my discount code didn't apply to order 52480 please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: order 41078 arrived damaged, the box was crushed", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: do you charge tax on international orders thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: how do I turn on two-factor authentication asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: I want to complain about a rude delivery driver", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hello team, tracking says order 53797 was delivered but it never arrived", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "do you sell gift cards thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, do you sell gift cards", "expected": {"category": "other", "priority": "low"}}
+{"input": "tracking says order 50470 was delivered but it never arrived asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "someone changed my password and email, I'm locked out", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "my discount code didn't apply to order 56809 thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: someone changed my password and email, I'm locked out", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "URGENT: someone is using my card on your site, 5 orders I didn't make thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "do you charge tax on international orders please help", "expected": {"category": "billing", "priority": "low"}}
+{"input": "the password reset email never arrives thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hello team, my account was hacked, there are orders I didn't place thanks", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hello team, parcel 51920 marked delivered, nothing here, it was a gift please help", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "can I change the address for order 49534 thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: refund for order 49144 please, it arrived broken", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "order 48411 arrived damaged, the box was crushed asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "URGENT: tracking says order 58949 was delivered but it never arrived!!", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "is the oak desk back in stock", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: order 59348 arrived damaged, the box was crushed asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hi, tracking says order 53977 was delivered but it never arrived asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: tracking says order 41651 was delivered but it never arrived asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "someone changed my password and email, I'm locked out!!", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "quick question: delete my account and all my data thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "quick question: the total on order 57992 is wrong thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: how do I turn on two-factor authentication please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "the total on order 55929 is wrong", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: is the oak desk back in stock", "expected": {"category": "other", "priority": "low"}}
+{"input": "do you ship to Iceland!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: your site charged me in the wrong currency and support ignored me", "expected": {"category": "other", "priority": "normal"}}
+{"input": "quick question: do you charge tax on international orders", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: your site charged me in the wrong currency and support ignored me!!", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hi, refund for order 54140 please, it arrived broken please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: my card was charged 3 times in an hour, I didn't buy anything", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, someone is using my card on your site, 5 orders I didn't make please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "quick question: your site charged me in the wrong currency and support ignored me please help", "expected": {"category": "other", "priority": "normal"}}
+{"input": "my account was hacked, there are orders I didn't place thanks", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "quick question: delete my account and all my data!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "order 49416 arrived damaged, the box was crushed thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hello team, how do I change my email address thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: do you sell gift cards thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, how much is express shipping", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: your website is slow today!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "the total on order 59138 is wrong", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hi, someone changed my password and email, I'm locked out thanks", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "URGENT: thanks!!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, your website is slow today", "expected": {"category": "other", "priority": "low"}}
+{"input": "someone changed my password and email, I'm locked out thanks", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hi, how do I turn on two-factor authentication!!", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: do you ship to Iceland asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "quick question: what payment methods do you accept", "expected": {"category": "billing", "priority": "low"}}
+{"input": "refund for order 40595 please, it arrived broken asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "delete my account and all my data thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "tracking says order 48353 was delivered but it never arrived", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hi, do you charge tax on international orders", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: do you sell gift cards!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: the total on order 44830 is wrong", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "change my account email to new@example.com please help", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: do you sell gift cards", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, is the blue kettle back in stock asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "delete my account and all my data please help", "expected": {"category": "account", "priority": "normal"}}
+{"input": "order 47110 arrived damaged, the box was crushed!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "can I get an invoice for order 45724 with my VAT number", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, do you ship to Japan!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: someone changed my password and email, I'm locked out!!", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hi, I was charged twice for order 54422 asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "delete my account and all my data", "expected": {"category": "account", "priority": "normal"}}
+{"input": "where is order 55506, it's 5 days late", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hi, parcel 45363 marked delivered, nothing here, it was a gift please help", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: can I get an invoice for order 55832 with my VAT number thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: how do I turn on two-factor authentication", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: parcel 45251 marked delivered, nothing here, it was a gift please help", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, someone is using my card on your site, 3 orders I didn't make please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "can I change the address for order 40085", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hello team, do you ship to Brazil asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "quick question: parcel 55497 marked delivered, nothing here, it was a gift asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "URGENT: parcel 56073 marked delivered, nothing here, it was a gift", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, is the oak desk back in stock", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: someone is using my card on your site, 4 orders I didn't make asap", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "quick question: your website is slow today", "expected": {"category": "other", "priority": "low"}}
+{"input": "thanks!", "expected": {"category": "other", "priority": "low"}}
+{"input": "do you charge tax on international orders asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, can I get an invoice for order 42129 with my VAT number thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "someone is using my card on your site, 5 orders I didn't make!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, how do I turn on two-factor authentication asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "change my account email to new@example.com!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, your website is slow today", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, the password reset email never arrives!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "refund for order 56569 please, it arrived broken", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "fraud alert: charges from you I never authorised, order 57309", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "do you charge tax on international orders asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: can I get an invoice for order 53463 with my VAT number thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, where do I see my order history asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, your site charged me in the wrong currency and support ignored me asap", "expected": {"category": "other", "priority": "normal"}}
+{"input": "how do I change my email address!!", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: thanks! please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, hello", "expected": {"category": "other", "priority": "low"}}
+{"input": "order 47736 arrived damaged, the box was crushed asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "URGENT: fraud alert: charges from you I never authorised, order 46840 thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, what payment methods do you accept", "expected": {"category": "billing", "priority": "low"}}
+{"input": "your site charged me in the wrong currency and support ignored me asap", "expected": {"category": "other", "priority": "normal"}}
+{"input": "how do I change my email address", "expected": {"category": "account", "priority": "low"}}
+{"input": "thanks!!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, the total on order 46724 is wrong asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: someone is using my card on your site, 3 orders I didn't make thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, delete my account and all my data thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: do you charge tax on international orders!!", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, tracking says order 53361 was delivered but it never arrived thanks", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: the total on order 55039 is wrong!!", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: parcel 45302 marked delivered, nothing here, it was a gift asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: how much is express shipping asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hello team, my card was charged 4 times in an hour, I didn't buy anything thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, do you ship to Japan asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "your site charged me in the wrong currency and support ignored me", "expected": {"category": "other", "priority": "normal"}}
+{"input": "quick question: do you sell gift cards asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, where is order 49010, it's 5 days late asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "thanks!!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "the total on order 56670 is wrong asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: I want to complain about a rude delivery driver thanks", "expected": {"category": "other", "priority": "normal"}}
+{"input": "quick question: my card was charged 3 times in an hour, I didn't buy anything thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, why is my account suspended please help", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, can I get an invoice for order 41581 with my VAT number asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: my card was charged 5 times in an hour, I didn't buy anything thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, how do I change my email address asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: delete my account and all my data", "expected": {"category": "account", "priority": "normal"}}
+{"input": "where do I see my order history please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "hello team, do you charge tax on international orders", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, parcel 50079 marked delivered, nothing here, it was a gift asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: your site charged me in the wrong currency and support ignored me please help", "expected": {"category": "other", "priority": "normal"}}
+{"input": "hi, my card was charged 4 times in an hour, I didn't buy anything!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "URGENT: why is my account suspended asap", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hi, is the blue kettle back in stock thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "parcel 41031 marked delivered, nothing here, it was a gift", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "your site charged me in the wrong currency and support ignored me", "expected": {"category": "other", "priority": "normal"}}
+{"input": "order 58146 arrived damaged, the box was crushed please help", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "do you ship to Brazil please help", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "how do I change my email address thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, how long does standard delivery take thanks", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: do you sell gift cards please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: can I get an invoice for order 54744 with my VAT number", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, my discount code didn't apply to order 41782 asap", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "quick question: hello", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, where is order 56117, it's 4 days late please help", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "what payment methods do you accept please help", "expected": {"category": "billing", "priority": "low"}}
+{"input": "do you charge tax on international orders", "expected": {"category": "billing", "priority": "low"}}
+{"input": "where is order 56911, it's 4 days late asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hello team, someone changed my password and email, I'm locked out!!", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "URGENT: how much is express shipping", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "quick question: parcel 55818 marked delivered, nothing here, it was a gift thanks", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "where is order 56039, it's 5 days late thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "my card was charged 4 times in an hour, I didn't buy anything thanks", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, do you sell gift cards!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "hello team, order 46945 arrived damaged, the box was crushed asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "URGENT: delete my account and all my data please help", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hello team, where is order 51498, it's 6 days late!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hi, do you charge tax on international orders asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: how do I turn on two-factor authentication!!", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: someone changed my password and email, I'm locked out please help", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "quick question: your website is slow today!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, where is order 54109, it's 4 days late", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hi, parcel 43322 marked delivered, nothing here, it was a gift", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, my card was charged 2 times in an hour, I didn't buy anything", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "URGENT: my discount code didn't apply to order 51932", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "what payment methods do you accept", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, tracking says order 44355 was delivered but it never arrived thanks", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: where is order 57553, it's 5 days late", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "I was charged twice for order 47885", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "thanks!", "expected": {"category": "other", "priority": "low"}}
+{"input": "quick question: the password reset email never arrives", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: how do I turn on two-factor authentication please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "hi, do you ship to Brazil!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "URGENT: can I get an invoice for order 49757 with my VAT number", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, I was charged twice for order 43202", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hello team, the password reset email never arrives", "expected": {"category": "account", "priority": "normal"}}
+{"input": "someone is using my card on your site, 3 orders I didn't make asap", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, my discount code didn't apply to order 46073", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hello team, why is my account suspended", "expected": {"category": "account", "priority": "normal"}}
+{"input": "is the oak desk back in stock!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "the password reset email never arrives", "expected": {"category": "account", "priority": "normal"}}
+{"input": "quick question: the password reset email never arrives asap", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: where is order 41206, it's 3 days late please help", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: do you charge tax on international orders please help", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: hello asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, my card was charged 5 times in an hour, I didn't buy anything please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "URGENT: your site charged me in the wrong currency and support ignored me thanks", "expected": {"category": "other", "priority": "normal"}}
+{"input": "URGENT: can I change the address for order 40013 asap", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "tracking says order 56270 was delivered but it never arrived", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "quick question: thanks!!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: how do I change my email address", "expected": {"category": "account", "priority": "low"}}
+{"input": "URGENT: my discount code didn't apply to order 52505 please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "URGENT: how do I turn on two-factor authentication thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "hello team, fraud alert: charges from you I never authorised, order 58326!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "URGENT: change my account email to new@example.com!!", "expected": {"category": "account", "priority": "normal"}}
+{"input": "hello team, how long does standard delivery take", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hello team, do you charge tax on international orders thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: someone is using my card on your site, 2 orders I didn't make", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "quick question: what payment methods do you accept thanks", "expected": {"category": "billing", "priority": "low"}}
+{"input": "parcel 52774 marked delivered, nothing here, it was a gift please help", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "hello team, hello!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "why is my account suspended thanks", "expected": {"category": "account", "priority": "normal"}}
+{"input": "parcel 48167 marked delivered, nothing here, it was a gift asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "someone is using my card on your site, 5 orders I didn't make asap", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, parcel 42965 marked delivered, nothing here, it was a gift asap", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "URGENT: where is order 48613, it's 6 days late thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: can I change the address for order 46537 thanks", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "is the blue kettle back in stock!!", "expected": {"category": "other", "priority": "low"}}
+{"input": "the password reset email never arrives", "expected": {"category": "account", "priority": "normal"}}
+{"input": "parcel 48095 marked delivered, nothing here, it was a gift", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "how long does standard delivery take", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "quick question: your site charged me in the wrong currency and support ignored me thanks", "expected": {"category": "other", "priority": "normal"}}
+{"input": "your website is slow today thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "URGENT: the total on order 55807 is wrong please help", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "what payment methods do you accept please help", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hi, fraud alert: charges from you I never authorised, order 53728!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, how do I turn on two-factor authentication please help", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: thanks! please help", "expected": {"category": "other", "priority": "low"}}
+{"input": "my discount code didn't apply to order 54649", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hello team, parcel 40192 marked delivered, nothing here, it was a gift!!", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "what payment methods do you accept asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "hello team, my account was hacked, there are orders I didn't place!!", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "quick question: parcel 56970 marked delivered, nothing here, it was a gift", "expected": {"category": "shipping", "priority": "urgent"}}
+{"input": "URGENT: where is order 57390, it's 2 days late", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hello asap", "expected": {"category": "other", "priority": "low"}}
+{"input": "someone changed my password and email, I'm locked out please help", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "quick question: change my account email to new@example.com", "expected": {"category": "account", "priority": "normal"}}
+{"input": "quick question: what payment methods do you accept!!", "expected": {"category": "billing", "priority": "low"}}
+{"input": "order 41271 arrived damaged, the box was crushed", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "do you ship to Iceland!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "I want to complain about a rude delivery driver!!", "expected": {"category": "other", "priority": "normal"}}
+{"input": "the total on order 51819 is wrong thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hi, how much is express shipping", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "can I change the address for order 54827", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "hi, change my account email to new@example.com asap", "expected": {"category": "account", "priority": "normal"}}
+{"input": "how do I change my email address asap", "expected": {"category": "account", "priority": "low"}}
+{"input": "quick question: how do I turn on two-factor authentication", "expected": {"category": "account", "priority": "low"}}
+{"input": "how do I turn on two-factor authentication!!", "expected": {"category": "account", "priority": "low"}}
+{"input": "can I get an invoice for order 56111 with my VAT number", "expected": {"category": "billing", "priority": "low"}}
+{"input": "URGENT: my card was charged 2 times in an hour, I didn't buy anything!!", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "fraud alert: charges from you I never authorised, order 53161 please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hi, your website is slow today", "expected": {"category": "other", "priority": "low"}}
+{"input": "someone is using my card on your site, 4 orders I didn't make", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "URGENT: how much is express shipping asap", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "hello team, someone changed my password and email, I'm locked out please help", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "how much is express shipping!!", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "quick question: my discount code didn't apply to order 47628 thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hi, where is order 44268, it's 2 days late!!", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "quick question: someone is using my card on your site, 6 orders I didn't make please help", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "hello team, someone is using my card on your site, 6 orders I didn't make asap", "expected": {"category": "billing", "priority": "urgent"}}
+{"input": "do you ship to Brazil thanks", "expected": {"category": "shipping", "priority": "low"}}
+{"input": "do you charge tax on international orders!!", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: your website is slow today thanks", "expected": {"category": "other", "priority": "low"}}
+{"input": "is the blue kettle back in stock", "expected": {"category": "other", "priority": "low"}}
+{"input": "I want to complain about a rude delivery driver thanks", "expected": {"category": "other", "priority": "normal"}}
+{"input": "my account was hacked, there are orders I didn't place", "expected": {"category": "account", "priority": "urgent"}}
+{"input": "hello team, do you charge tax on international orders asap", "expected": {"category": "billing", "priority": "low"}}
+{"input": "quick question: why is my account suspended", "expected": {"category": "account", "priority": "normal"}}
+{"input": "URGENT: my discount code didn't apply to order 50143 thanks", "expected": {"category": "billing", "priority": "normal"}}
+{"input": "hello", "expected": {"category": "other", "priority": "low"}}
+{"input": "hi, can I change the address for order 44892", "expected": {"category": "shipping", "priority": "normal"}}
+{"input": "URGENT: how do I change my email address thanks", "expected": {"category": "account", "priority": "low"}}
+{"input": "where do I see my order history asap", "expected": {"category": "account", "priority": "low"}}
