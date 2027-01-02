@@ -1,0 +1,12 @@
+{"q": "How long do I have to return something?", "must": ["30 days"]}
+{"q": "Do gift cards expire?", "must": ["never"]}
+{"q": "How much is express shipping?", "must": ["9.99"]}
+{"q": "What warranty does the oak desk have?", "must": ["year"]}
+{"q": "Checkout fails with E-4417, what does it mean?", "must": ["bank"]}
+{"q": "How long do I have to return something?", "must": ["30 days"]}
+{"q": "Why was I charged twice, and how does that compare with what my invoice says?", "must": ["3"]}
+{"q": "Can I get 2FA codes by SMS?", "must": ["not"]}
+{"q": "Do you ship to Iceland?", "must": ["Iceland"]}
+{"q": "Do gift cards expire?", "must": ["never"]}
+{"q": "My vase arrived broken 6 weeks ago. Explain my options and the steps, and also how the refund is paid.", "must": ["60 days"]}
+{"q": "How do I clean the blue lamp?", "must": ["dry cloth"]}
